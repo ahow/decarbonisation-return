@@ -4,7 +4,7 @@ A pilot framework that measures decarbonisation achieved per $m invested, on one
 
 | File | What it is |
 |---|---|
-| `index.html` | Interactive explorer: scatter plot of Sharpe ratio against decarbonisation return for 34 climate strategies and 10 asset-class benchmarks, a portfolio builder, and a methodology page |
+| `index.html` | Interactive explorer: scatter plot of Sharpe ratio against decarbonisation return for 32 climate strategies and 9 asset-class benchmarks (strategies with zero attribution, such as carbon allowance funds, are not shown), a portfolio builder, and a methodology page |
 | `decarbonisation-return-model.xlsx` | The pilot model, with formulas, evidence register and assumptions |
 | `decarbonisation-return-slides.pdf` | 24-slide summary deck |
 
