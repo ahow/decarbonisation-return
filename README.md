@@ -15,3 +15,5 @@ Figures are from the pilot model as at 9 to 10 December 2026 and are illustrativ
 ## Viewing the explorer
 
 `index.html` is self-contained apart from Chart.js and two web fonts loaded from public CDNs. Open it in a browser, or serve the repository with GitHub Pages (Settings, Pages, deploy from the `main` branch, root folder).
+
+Live page: https://ahow.github.io/decarbonisation-return/
